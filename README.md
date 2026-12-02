@@ -71,12 +71,12 @@ jge  too_big            ; n >= 100
 
 The loop counts down in `esi` with `dec esi` / `jnz greet_loop`. I used `esi` instead of `ecx` because the I/O routines call into C and C is allowed to overwrite `ecx` and `edx`, but not `ebx`, `esi` or `edi`.
 
-![valid run] <img width="649" height="832" alt="task2a" src="https://github.com/user-attachments/assets/5189261d-f693-46a0-ad6c-126e8afc41c3" />
+[valid run] <img width="649" height="832" alt="task2a" src="https://github.com/user-attachments/assets/5189261d-f693-46a0-ad6c-126e8afc41c3" />
 
-![number too small] <img width="649" height="62" alt="task2a_numbertoosmall" src="https://github.com/user-attachments/assets/ad8bee9d-d1bd-454f-b368-c4f22738ad3c" />
+[number too small] <img width="649" height="62" alt="task2a_numbertoosmall" src="https://github.com/user-attachments/assets/ad8bee9d-d1bd-454f-b368-c4f22738ad3c" />
 
 
-![number too big] <img width="679" height="74" alt="task2a_numbertoobig" src="https://github.com/user-attachments/assets/f57db7ae-0b6b-47e1-b151-22d3d3f0899c" />
+[number too big] <img width="679" height="74" alt="task2a_numbertoobig" src="https://github.com/user-attachments/assets/f57db7ae-0b6b-47e1-b151-22d3d3f0899c" />
 
 
 ### task2b.asm (array and sum)
@@ -94,7 +94,7 @@ fill_loop:
 
 Each element is 4 bytes, which is why the index is multiplied by 4. The total should be 5050.
 
-![task2b output](screenshots/task2b.png)
+[task2b output] <img width="653" height="70" alt="task2b" src="https://github.com/user-attachments/assets/ef105187-8a6c-4b33-ab31-e15382e741fe" />
 
 ### task2c.asm (sum of a range)
 
