@@ -133,5 +133,6 @@ That way I don't need a separate link rule for each program, and `driver.o` and 
 
 If I run `make` a second time it says there is nothing to do, and if I change one `.asm` file only that program gets rebuilt.
 
-![make output](screenshots/make.png)
-![make after changing one file](screenshots/make_rebuild.png)
+[make output] <img width="643" height="70" alt="make_output" src="https://github.com/user-attachments/assets/d9b60e13-0449-46ff-bafe-2b7c831e17a4" />
+
+[make after changing one file]  <img width="954" height="647" alt="make_after_changing_1file" src="https://github.com/user-attachments/assets/90415911-f04e-4bb1-87af-d6c335952b24" />
