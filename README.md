@@ -113,8 +113,10 @@ range_loop:
 
 I tried 1 to 100 (5050), 1 to 10 (55), 5 to 5 (5), and some bad ones like 10 to 5 and 0 to 5.
 
-![valid range](screenshots/task2c_ok.png)
-![invalid range](screenshots/task2c_bad.png)
+[valid range] <img width="662" height="124" alt="task2c" src="https://github.com/user-attachments/assets/78196030-258d-4d2b-bddc-e4f4a70e17a6" />
+
+[invalid range] <img width="834" height="155" alt="task2c_error" src="https://github.com/user-attachments/assets/81374ad4-1d85-4b5c-b782-08cf785bfe5f" />
+
 
 ## Task 3: Makefile
 
