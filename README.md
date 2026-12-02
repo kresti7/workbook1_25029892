@@ -31,7 +31,8 @@ The square brackets are important. `mov eax, [integer1]` loads the number stored
 
 `enter 0,0` and `leave` build and tear down the stack frame, and `pusha`/`popa` save and restore all the registers so the C code that called `asm_main` doesn't get anything messed up. `mov eax, 0` right before `leave` is the return value that `main` passes back.
 
-![task1 output](screenshots/task1.png)
+![task1 output](<img width="1096" height="404" alt="task1" src="https://github.com/user-attachments/assets/11e9e707-3fae-4b74-aebc-826e76d6b25a" />
+)
 
 ### task1_2.asm
 
