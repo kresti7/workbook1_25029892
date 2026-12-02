@@ -47,7 +47,8 @@ call print_int
 
 `read_int` puts the number it reads into `eax`, so I copy it into memory straight away. Strings are defined with `db` and end in `, 0` because `print_string` keeps printing until it hits a zero byte.
 
-![task1_2 output](screenshots/task1_2.png)
+<img width="751" height="146" alt="task1_2" src="https://github.com/user-attachments/assets/4f4446c2-cdf1-49b8-8ac0-fc1c841b95f0" />
+
 
 ## Task 2
 
