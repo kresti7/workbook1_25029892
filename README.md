@@ -71,9 +71,13 @@ jge  too_big            ; n >= 100
 
 The loop counts down in `esi` with `dec esi` / `jnz greet_loop`. I used `esi` instead of `ecx` because the I/O routines call into C and C is allowed to overwrite `ecx` and `edx`, but not `ebx`, `esi` or `edi`.
 
-![valid run](screenshots/task2a_ok.png)
-![number too small](screenshots/task2a_small.png)
-![number too big](screenshots/task2a_big.png)
+![valid run] <img width="649" height="832" alt="task2a" src="https://github.com/user-attachments/assets/5189261d-f693-46a0-ad6c-126e8afc41c3" />
+
+![number too small] <img width="649" height="62" alt="task2a_numbertoosmall" src="https://github.com/user-attachments/assets/ad8bee9d-d1bd-454f-b368-c4f22738ad3c" />
+
+
+![number too big] <img width="679" height="74" alt="task2a_numbertoobig" src="https://github.com/user-attachments/assets/f57db7ae-0b6b-47e1-b151-22d3d3f0899c" />
+
 
 ### task2b.asm (array and sum)
 
